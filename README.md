@@ -14,21 +14,8 @@ Analysis of the public Olist Brazilian e-commerce dataset (a marketplace, used h
 3. From this folder: `python analysis.py`
 4. Results appear in `output/`.
 
-## Dashboard (Power BI Desktop)
-First run `analysis.py`. Then in Power BI: **Home > Get data > Text/CSV**, and load each file from `output/`.
-
-### Page 1 (do this first)
-1. **Card:** `revenue` from `monthly_sales` (Sum). Rename it "Total revenue (R$)".
-2. **Card:** `orders` from `monthly_sales` (Sum). Rename it "Total orders".
-3. **Line chart:** X-axis `month`, Y-axis `revenue`. If Power BI turns `month` into a date hierarchy, pick `month` instead of "Date Hierarchy" in the X-axis dropdown.
-4. **Bar chart:** `category` and `revenue` from `category_sales`. In Filters, choose Top N = 10 by revenue.
-
-### Page 2 (later)
-- Bar chart of the top states from `state_sales`.
-- Donut chart from `repeat_customers` (`customer_type`, `customers`).
-- Column chart from `delivery_vs_reviews` (`delivery`, `avg_review`).
-
-Save as `dashboard.pbix` and add a screenshot to GitHub.
+## Dashboard (planned)
+A Power BI dashboard showing total revenue, orders, monthly sales and top categories.
 
 ## Notes
 - Only delivered orders are counted. Revenue is item price, without freight, in Brazilian reais (R$).
@@ -47,4 +34,4 @@ Save as `dashboard.pbix` and add a screenshot to GitHub.
 - Track late deliveries and warn customers early when a delay is likely.
 - Plan stock and delivery capacity ahead of the November peak.
 
-Data: Olist, from https://github.com/olist/work-at-olist-data
+Data: Olist, from https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
